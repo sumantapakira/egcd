@@ -1,6 +1,6 @@
 # EGCD code example
 
-Periodic ontology-constrained decoding for biomedical text. This folder is enough to run the decoder checks, score a sentence against a PrimeKG slice, and generate one continuation with BioGPT.
+Periodic ontology-constrained decoding for biomedical text. This repo is to run the decoder checks, score a sentence against a PrimeKG slice, and generate one continuation with BioGPT.
 
 Run every command from this directory.
 
