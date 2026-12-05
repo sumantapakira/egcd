@@ -1,0 +1,67 @@
+{
+  "timestamp_utc": "2026-09-16Tmerged",
+  "device": "cuda",
+  "n_drugs": 100,
+  "models": [
+    {
+      "name": "biomistral",
+      "hf_id": "BioMistral/BioMistral-7B",
+      "n_drugs": 100,
+      "elapsed_sec": 8256.7,
+      "aggregate": {
+        "unconstrained_egp": 0.7395,
+        "unconstrained_abs": 0.05,
+        "prefix_tcd_egp": 0.9278,
+        "prefix_tcd_tgt": 0.8267,
+        "egcd_egp": 0.9859,
+        "egcd_tgt": 0.8614,
+        "egcd_uniq": 3.85,
+        "egcd_abs": 0.04,
+        "egcd_rerank_egp": 0.9879,
+        "egcd_rerank_tgt": 0.8645,
+        "egcd_rerank_uniq": 3.83,
+        "egcd_rerank_abs": 0.01
+      }
+    },
+    {
+      "name": "meditron",
+      "hf_id": "epfl-llm/meditron-7b",
+      "n_drugs": 100,
+      "elapsed_sec": 8351.8,
+      "aggregate": {
+        "unconstrained_egp": 0.8275,
+        "unconstrained_abs": 0.08,
+        "prefix_tcd_egp": 0.8303,
+        "prefix_tcd_tgt": 0.6678,
+        "egcd_egp": 0.9745,
+        "egcd_tgt": 0.8355,
+        "egcd_uniq": 3.86,
+        "egcd_abs": 0.0,
+        "egcd_rerank_egp": 0.9865,
+        "egcd_rerank_tgt": 0.8764,
+        "egcd_rerank_uniq": 3.86,
+        "egcd_rerank_abs": 0.0
+      }
+    },
+    {
+      "name": "llama3-8b",
+      "hf_id": "meta-llama/Meta-Llama-3-8B-Instruct",
+      "n_drugs": 100,
+      "elapsed_sec": 8761.4,
+      "aggregate": {
+        "unconstrained_egp": 0.5983,
+        "unconstrained_abs": 0.15,
+        "prefix_tcd_egp": 0.8841,
+        "prefix_tcd_tgt": 0.7712,
+        "egcd_egp": 0.9679,
+        "egcd_tgt": 0.8958,
+        "egcd_uniq": 3.88,
+        "egcd_abs": 0.06,
+        "egcd_rerank_egp": 0.9798,
+        "egcd_rerank_tgt": 0.9142,
+        "egcd_rerank_uniq": 3.8,
+        "egcd_rerank_abs": 0.0
+      }
+    }
+  ]
+}

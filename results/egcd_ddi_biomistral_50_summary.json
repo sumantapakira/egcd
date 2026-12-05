@@ -1,0 +1,20 @@
+{
+  "n_pairs": 50,
+  "hf_model": "BioMistral/BioMistral-7B",
+  "seed": 42,
+  "with_rerank": true,
+  "elapsed_sec": 4881.4,
+  "timestamp_utc": "2026-09-14T18:36:23.529730+00:00",
+  "aggregate": {
+    "egcd_egp": 0.9985,
+    "egcd_tgt": 0.8004,
+    "egcd_uniq": 3.94,
+    "egcd_abs": 0.04,
+    "egcd_str": 0.351,
+    "egcd_rmr": 0.1533,
+    "unc_egp": 0.6828,
+    "unc_str_proxy": 0.0578,
+    "mean_n_shared": 2.16,
+    "mean_union_size": 24.32
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "n_drugs": 50,
+  "hf_model": "BioMistral/BioMistral-7B",
+  "seed": 42,
+  "with_rerank": true,
+  "elapsed_sec": 8868.8,
+  "timestamp_utc": "2026-09-14T17:08:44.136279+00:00",
+  "aggregate": {
+    "list_egcd": {
+      "egp": 0.987,
+      "tgt": 0.878,
+      "uniq": 3.82,
+      "abs": 0.02,
+      "rmr": 0.0267
+    },
+    "moa_egcd": {
+      "egp": 0.9946,
+      "tgt": 0.7615,
+      "uniq": 3.88,
+      "abs": 0.04,
+      "rmr": 0.0533
+    },
+    "moa_unc": {
+      "egp": 0.7096,
+      "tgt": 0.092,
+      "abs": 0.14
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "n_drugs": 500,
+  "elapsed_sec": 2931.2,
+  "hf_model": "microsoft/biogpt",
+  "max_new_tokens": 50,
+  "top_k_trigger": 10,
+  "egcd_mode": "periodic",
+  "n_entity_slots": 4,
+  "free_slot_length": 6,
+  "max_entity_tokens": 8,
+  "seed": 42,
+  "timestamp_utc": "2026-09-15T10:08:57.110226+00:00",
+  "aggregate": {
+    "unconstrained_egp_mean": 0.8673,
+    "unconstrained_target_precision_mean": 0.01,
+    "unconstrained_rsr_mean": null,
+    "prefix_tcd_egp_mean": 0.9538,
+    "prefix_tcd_target_precision_mean": 0.9107,
+    "prefix_tcd_rsr_mean": null,
+    "egcd_local_egp_mean": 0.9848,
+    "egcd_local_target_precision_mean": 0.8017,
+    "egcd_local_rsr_mean": null,
+    "egcd_local_avg_grounded_entities": 3.952,
+    "egcd_local_avg_unique_grounded": 3.718,
+    "egcd_ontology_egp_mean": 0.9315,
+    "egcd_ontology_target_precision_mean": 0.007,
+    "egcd_ontology_avg_grounded_entities": 3.896,
+    "detector_recall_r_d_mean": 0.7322,
+    "theorem1_K_mean": 3.718,
+    "theorem1_M_mean": 1.374,
+    "theorem1_bound_mean": 0.7665,
+    "theorem1_egp_aligned_mean": 0.7773,
+    "theorem1_egp_aligned_ge_bound_rate": 1.0,
+    "theorem1_n_checked": 500
+  },
+  "by_target_stratum": {
+    "high": {
+      "n": 11,
+      "egcd_local_egp_mean": 0.9515,
+      "egcd_local_target_prec_mean": 0.6864
+    },
+    "low": {
+      "n": 267,
+      "egcd_local_egp_mean": 0.9849,
+      "egcd_local_target_prec_mean": 0.7838
+    },
+    "medium": {
+      "n": 222,
+      "egcd_local_egp_mean": 0.9863,
+      "egcd_local_target_prec_mean": 0.8288
+    }
+  },
+  "output_jsonl": "/Users/sumantapakira/Desktop/Projects/Misc/ML/G-Retriever-main/results/egcd_drugbank_decode_500_free6.jsonl",
+  "newly_evaluated": 500
+}

@@ -1,0 +1,167 @@
+{
+  "n_drugs": 500,
+  "seed": 42,
+  "hf_model": "microsoft/biogpt",
+  "elapsed_sec": 5025.5,
+  "timestamp_utc": "2026-08-09T10:10:01.034381+00:00",
+  "results": [
+    {
+      "config": {
+        "name": "greedy",
+        "do_sample": false,
+        "temperature": 1.0,
+        "top_p": 1.0
+      },
+      "n": 500,
+      "egp_mean": 0.9818,
+      "tgt_mean": 0.8857,
+      "uniq_mean": 3.81,
+      "abs_rate": 0.708
+    },
+    {
+      "config": {
+        "name": "temp0.7",
+        "do_sample": true,
+        "temperature": 0.7,
+        "top_p": 1.0
+      },
+      "n": 500,
+      "egp_mean": 0.9777,
+      "tgt_mean": 0.9061,
+      "uniq_mean": 3.788,
+      "abs_rate": 0.498
+    },
+    {
+      "config": {
+        "name": "topp0.9",
+        "do_sample": true,
+        "temperature": 1.0,
+        "top_p": 0.9
+      },
+      "n": 500,
+      "egp_mean": 0.9688,
+      "tgt_mean": 0.8915,
+      "uniq_mean": 3.79,
+      "abs_rate": 0.35
+    },
+    {
+      "config": {
+        "name": "temp0.7_topp0.9",
+        "do_sample": true,
+        "temperature": 0.7,
+        "top_p": 0.9
+      },
+      "n": 500,
+      "egp_mean": 0.9761,
+      "tgt_mean": 0.8885,
+      "uniq_mean": 3.822,
+      "abs_rate": 0.572
+    }
+  ],
+  "examples": {
+    "greedy": [
+      {
+        "drug": "imatinib",
+        "egp": 1.0,
+        "target_precision": 1.0,
+        "n_unique": 4,
+        "abs": 1.0,
+        "text": "pdgfra in a zebrafish model of GIST pdgfrb-null GIST. (1 ntrk1). (2). ddr1."
+      },
+      {
+        "drug": "metformin",
+        "egp": 1.0,
+        "target_precision": 0.6667,
+        "n_unique": 4,
+        "abs": 0.0,
+        "text": "gpd1 to inhibit the growth of pancreatic prkab1-expressing cancer cells. (etfdh, ctnnb1) slc22a2-expressing pancreatic cancer cells."
+      },
+      {
+        "drug": "sildenafil",
+        "egp": 1.0,
+        "target_precision": 1.0,
+        "n_unique": 4,
+        "abs": 0.0,
+        "text": "pde6h to inhibit the activity of the pde6g-pde6h complex pde5a-pde6g. abcb1."
+      }
+    ],
+    "temp0.7": [
+      {
+        "drug": "imatinib",
+        "egp": 1.0,
+        "target_precision": 0.8333,
+        "n_unique": 4,
+        "abs": 0.0,
+        "text": "pdgfrb in human breast cancer and acts ntrk1-1 through phosphorylation of the pdgfra amino terminal domain. (ABSTRACT bcr / abl)"
+      },
+      {
+        "drug": "metformin",
+        "egp": 1.0,
+        "target_precision": 1.0,
+        "n_unique": 4,
+        "abs": 1.0,
+        "text": "slc22a3, a Na (+) slc22a2-like channel and blocks the slc22a1-like Na (+) slc29a4-like channel."
+      },
+      {
+        "drug": "sildenafil",
+        "egp": 1.0,
+        "target_precision": 1.0,
+        "n_unique": 4,
+        "abs": 1.0,
+        "text": "pde6g, a negative regulator of autophagy pde6h and the mammalian target of rapamycin pde5a. (1) The kinase slco1b1 and the autophagy-related protein 6g (pde6g) "
+      }
+    ],
+    "topp0.9": [
+      {
+        "drug": "imatinib",
+        "egp": 1.0,
+        "target_precision": 1.0,
+        "n_unique": 4,
+        "abs": 0.0,
+        "text": "pdgfra which is a subunit of the pdgfrb complex to inhibit BCR-ABL bcr-abl kinase activity. (abcb11)."
+      },
+      {
+        "drug": "metformin",
+        "egp": 1.0,
+        "target_precision": 1.0,
+        "n_unique": 4,
+        "abs": 1.0,
+        "text": "gpd1 through its ability to prevent AMP etfdh-induced translation suppression. (slc22a2). (slc22prkab1.)."
+      },
+      {
+        "drug": "sildenafil",
+        "egp": 1.0,
+        "target_precision": 1.0,
+        "n_unique": 4,
+        "abs": 0.0,
+        "text": "pde6g, thereby reducing its inhibitory effect pde6h-1 mRNA. Part I pde5a and pde6h-slco1b1 levels are increased."
+      }
+    ],
+    "temp0.7_topp0.9": [
+      {
+        "drug": "imatinib",
+        "egp": 1.0,
+        "target_precision": 0.6,
+        "n_unique": 4,
+        "abs": 1.0,
+        "text": "pdgfra, which is required for the pdgfrb-mediated control of the virulence orm1 gene. (ABSTRACT TRUNCATED AT bcr"
+      },
+      {
+        "drug": "metformin",
+        "egp": 1.0,
+        "target_precision": 1.0,
+        "n_unique": 4,
+        "abs": 1.0,
+        "text": "gpd1 in a mechanism-dependent manner prkab1. (1). (slc22a2). (2). slc22a3 (3)."
+      },
+      {
+        "drug": "sildenafil",
+        "egp": 1.0,
+        "target_precision": 1.0,
+        "n_unique": 4,
+        "abs": 1.0,
+        "text": "pde6h in the brain. (1 pde6g). (2 pdepde5a). (3 pdeabcb1). (4 pdeabcb1g)."
+      }
+    ]
+  }
+}

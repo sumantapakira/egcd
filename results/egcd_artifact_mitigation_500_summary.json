@@ -1,0 +1,49 @@
+{
+  "n_drugs": 500,
+  "hf_model": "microsoft/biogpt",
+  "seed": 42,
+  "elapsed_sec": 15452.6,
+  "timestamp_utc": "2026-08-07T12:15:55.134810+00:00",
+  "aggregate": {
+    "default": {
+      "egp_mean": 0.9818,
+      "tgt_mean": 0.8857,
+      "uniq_mean": 3.81,
+      "abs_rate": 0.708,
+      "artifact_score_mean": 2.4652,
+      "clean_rate": 0.292
+    },
+    "cleanup": {
+      "egp_mean": 0.9805,
+      "tgt_mean": 0.935,
+      "uniq_mean": 3.81,
+      "abs_rate": 0.196,
+      "artifact_score_mean": 0.567,
+      "clean_rate": 0.804
+    },
+    "free4": {
+      "egp_mean": 0.9888,
+      "tgt_mean": 0.9412,
+      "uniq_mean": 3.836,
+      "abs_rate": 0.158,
+      "artifact_score_mean": 0.442,
+      "clean_rate": 0.842
+    },
+    "rerank": {
+      "egp_mean": 0.9774,
+      "tgt_mean": 0.9453,
+      "uniq_mean": 3.53,
+      "abs_rate": 0.0,
+      "artifact_score_mean": 0.004,
+      "clean_rate": 1.0
+    },
+    "adaptive": {
+      "egp_mean": 0.984,
+      "tgt_mean": 0.9557,
+      "uniq_mean": 2.0,
+      "abs_rate": 0.002,
+      "artifact_score_mean": 0.012,
+      "clean_rate": 0.998
+    }
+  }
+}

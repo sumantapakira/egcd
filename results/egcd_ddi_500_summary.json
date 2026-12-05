@@ -1,0 +1,20 @@
+{
+  "n_pairs": 500,
+  "hf_model": "microsoft/biogpt",
+  "seed": 42,
+  "with_rerank": false,
+  "elapsed_sec": 1405.5,
+  "timestamp_utc": "2026-08-08T14:13:26.753320+00:00",
+  "aggregate": {
+    "egcd_egp": 0.9814,
+    "egcd_tgt": 0.8557,
+    "egcd_uniq": 3.954,
+    "egcd_abs": 0.682,
+    "egcd_str": 0.2259,
+    "egcd_rmr": 0.0607,
+    "unc_egp": 1.0,
+    "unc_str_proxy": 0.002,
+    "mean_n_shared": 1.962,
+    "mean_union_size": 21.406
+  }
+}

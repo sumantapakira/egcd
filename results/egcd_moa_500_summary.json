@@ -1,0 +1,29 @@
+{
+  "n_drugs": 500,
+  "hf_model": "microsoft/biogpt",
+  "seed": 42,
+  "with_rerank": false,
+  "elapsed_sec": 2664.2,
+  "timestamp_utc": "2026-08-08T13:49:12.894271+00:00",
+  "aggregate": {
+    "list_egcd": {
+      "egp": 0.9815,
+      "tgt": 0.8852,
+      "uniq": 3.81,
+      "abs": 0.708,
+      "rmr": 0.1883
+    },
+    "moa_egcd": {
+      "egp": 0.954,
+      "tgt": 0.8263,
+      "uniq": 3.83,
+      "abs": 0.732,
+      "rmr": 0.0758
+    },
+    "moa_unc": {
+      "egp": 0.3644,
+      "tgt": 0.01,
+      "abs": 0.0
+    }
+  }
+}

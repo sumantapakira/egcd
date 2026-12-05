@@ -1,0 +1,20 @@
+{
+  "n_drugs": 500,
+  "seed": 42,
+  "elapsed_sec": 759.9,
+  "reuse": "/Users/sumantapakira/Desktop/Projects/Misc/ML/G-Retriever-main/results/egcd_baselines_500.jsonl",
+  "timestamp_utc": "2026-08-07T07:10:08.083782+00:00",
+  "aggregate": {
+    "unconstrained_egp": 0.6945,
+    "unconstrained_tgt": 0.022,
+    "unconstrained_abs": 0.02,
+    "posthoc_filter_egp": 0.6895,
+    "posthoc_filter_tgt": 0.022,
+    "posthoc_filter_abs": 0.02,
+    "posthoc_replace_egp": 0.6945,
+    "posthoc_replace_tgt": 0.0337,
+    "posthoc_replace_abs": 0.02,
+    "egcd_local_egp": 0.9826,
+    "egcd_local_tgt": 0.8866
+  }
+}

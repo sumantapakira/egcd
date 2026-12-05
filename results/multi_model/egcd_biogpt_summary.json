@@ -1,0 +1,61 @@
+{
+  "n_drugs": 20,
+  "elapsed_sec": 382.2,
+  "hf_model": "microsoft/biogpt",
+  "max_new_tokens": 60,
+  "top_k_trigger": 10,
+  "egcd_mode": "periodic",
+  "n_entity_slots": 4,
+  "free_slot_length": 6,
+  "max_entity_tokens": 8,
+  "seed": 42,
+  "timestamp_utc": "2026-08-05T19:57:26.572894+00:00",
+  "aggregate": {
+    "unconstrained_egp_mean": 0.8333,
+    "unconstrained_target_precision_mean": 0.05,
+    "unconstrained_rsr_mean": null,
+    "prefix_tcd_egp_mean": 0.925,
+    "prefix_tcd_target_precision_mean": 0.825,
+    "prefix_tcd_rsr_mean": null,
+    "egcd_local_egp_mean": 0.9833,
+    "egcd_local_target_precision_mean": 0.88,
+    "egcd_local_rsr_mean": null,
+    "egcd_local_avg_grounded_entities": 4.0,
+    "egcd_local_avg_unique_grounded": 3.9,
+    "egcd_ontology_egp_mean": 0.9517,
+    "egcd_ontology_target_precision_mean": 0.0083,
+    "egcd_ontology_avg_grounded_entities": 3.95,
+    "beam_egp_mean": 0.8667,
+    "beam_target_precision_mean": 0.05,
+    "constrained_beam_egp_mean": 0.6967,
+    "constrained_beam_target_precision_mean": 0.4267,
+    "dfa_first_entity_egp_mean": 0.925,
+    "dfa_first_entity_target_precision_mean": 0.825,
+    "detector_recall_r_d_mean": 0.7808,
+    "theorem1_K_mean": 3.9,
+    "theorem1_M_mean": 1.15,
+    "theorem1_bound_mean": 0.8072,
+    "theorem1_egp_aligned_mean": 0.8272,
+    "theorem1_egp_aligned_ge_bound_rate": 1.0,
+    "theorem1_n_checked": 20
+  },
+  "by_target_stratum": {
+    "high": {
+      "n": 2,
+      "egcd_local_egp_mean": 1.0,
+      "egcd_local_target_prec_mean": 0.8334
+    },
+    "low": {
+      "n": 9,
+      "egcd_local_egp_mean": 0.963,
+      "egcd_local_target_prec_mean": 0.8444
+    },
+    "medium": {
+      "n": 9,
+      "egcd_local_egp_mean": 1.0,
+      "egcd_local_target_prec_mean": 0.9259
+    }
+  },
+  "output_jsonl": "/Users/sumantapakira/Desktop/Projects/Misc/ML/G-Retriever-main/results/multi_model/egcd_biogpt.jsonl",
+  "newly_evaluated": 20
+}

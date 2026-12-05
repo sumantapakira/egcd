@@ -1,0 +1,29 @@
+{
+  "n_drugs": 50,
+  "hf_model": "meta-llama/Meta-Llama-3-8B-Instruct",
+  "seed": 42,
+  "with_rerank": true,
+  "elapsed_sec": 7390.3,
+  "timestamp_utc": "2026-09-17T11:04:21.051214+00:00",
+  "aggregate": {
+    "list_egcd": {
+      "egp": 0.9643,
+      "tgt": 0.898,
+      "uniq": 3.8,
+      "abs": 0.0,
+      "rmr": 0.02
+    },
+    "moa_egcd": {
+      "egp": 0.9351,
+      "tgt": 0.8852,
+      "uniq": 3.86,
+      "abs": 0.06,
+      "rmr": 0.1333
+    },
+    "moa_unc": {
+      "egp": 0.5732,
+      "tgt": 0.13,
+      "abs": 0.16
+    }
+  }
+}

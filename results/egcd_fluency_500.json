@@ -1,0 +1,43 @@
+{
+  "input": "/Users/sumantapakira/Desktop/Projects/Misc/ML/G-Retriever-main/results/egcd_periodic_500.jsonl",
+  "baselines": null,
+  "hf_model": "microsoft/biogpt",
+  "device": "cpu",
+  "n_rows_abs": 558,
+  "n_rows_nll": 200,
+  "timestamp_utc": "2026-08-06T20:52:51.738144+00:00",
+  "results": {
+    "egcd_local": {
+      "n_abs": 558,
+      "abs_rate": 0.7025,
+      "mean_chars": 102.8,
+      "n_nll": 200,
+      "mean_nll": 3.9358,
+      "mean_ppl": 73.86
+    },
+    "egcd_ontology": {
+      "n_abs": 558,
+      "abs_rate": 0.6434,
+      "mean_chars": 102.1,
+      "n_nll": 200,
+      "mean_nll": 3.9518,
+      "mean_ppl": 67.35
+    },
+    "prefix_tcd": {
+      "n_abs": 558,
+      "abs_rate": 0.0,
+      "mean_chars": 53.9,
+      "n_nll": 200,
+      "mean_nll": 3.6864,
+      "mean_ppl": 620.41
+    },
+    "unconstrained": {
+      "n_abs": 558,
+      "abs_rate": 0.0179,
+      "mean_chars": 57.0,
+      "n_nll": 198,
+      "mean_nll": 1.8282,
+      "mean_ppl": 10.33
+    }
+  }
+}

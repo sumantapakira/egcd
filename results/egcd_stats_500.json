@@ -1,0 +1,261 @@
+{
+  "n_drugs": 500,
+  "input": "/Users/sumantapakira/Desktop/Projects/Misc/ML/G-Retriever-main/results/egcd_periodic_500.jsonl",
+  "timestamp_utc": "2026-08-06T20:48:47.667263+00:00",
+  "bootstrap": {
+    "unconstrained": {
+      "egp": {
+        "n": 247,
+        "mean": 0.6945,
+        "std": 0.4375,
+        "ci_low": 0.6398,
+        "ci_high": 0.749,
+        "ci_level": 0.95,
+        "n_bootstrap": 5000
+      },
+      "target_precision": {
+        "n": 500,
+        "mean": 0.022,
+        "std": 0.1389,
+        "ci_low": 0.011,
+        "ci_high": 0.035,
+        "ci_level": 0.95,
+        "n_bootstrap": 5000
+      }
+    },
+    "prefix_tcd": {
+      "egp": {
+        "n": 497,
+        "mean": 0.9158,
+        "std": 0.1852,
+        "ci_low": 0.8991,
+        "ci_high": 0.9316,
+        "ci_level": 0.95,
+        "n_bootstrap": 5000
+      },
+      "target_precision": {
+        "n": 500,
+        "mean": 0.857,
+        "std": 0.2611,
+        "ci_low": 0.8333,
+        "ci_high": 0.8797,
+        "ci_level": 0.95,
+        "n_bootstrap": 5000
+      }
+    },
+    "egcd_local": {
+      "egp": {
+        "n": 500,
+        "mean": 0.9826,
+        "std": 0.0764,
+        "ci_low": 0.9757,
+        "ci_high": 0.9889,
+        "ci_level": 0.95,
+        "n_bootstrap": 5000
+      },
+      "target_precision": {
+        "n": 500,
+        "mean": 0.8866,
+        "std": 0.1727,
+        "ci_low": 0.8715,
+        "ci_high": 0.9019,
+        "ci_level": 0.95,
+        "n_bootstrap": 5000
+      },
+      "n_unique_grounded": {
+        "n": 500,
+        "mean": 3.81,
+        "std": 0.4028,
+        "ci_low": 3.774,
+        "ci_high": 3.844,
+        "ci_level": 0.95,
+        "n_bootstrap": 5000
+      }
+    },
+    "egcd_ontology": {
+      "egp": {
+        "n": 500,
+        "mean": 0.9461,
+        "std": 0.0978,
+        "ci_low": 0.9374,
+        "ci_high": 0.9544,
+        "ci_level": 0.95,
+        "n_bootstrap": 5000
+      },
+      "target_precision": {
+        "n": 500,
+        "mean": 0.0053,
+        "std": 0.0379,
+        "ci_low": 0.0022,
+        "ci_high": 0.009,
+        "ci_level": 0.95,
+        "n_bootstrap": 5000
+      },
+      "n_unique_grounded": {
+        "n": 500,
+        "mean": 3.89,
+        "std": 0.3195,
+        "ci_low": 3.862,
+        "ci_high": 3.918,
+        "ci_level": 0.95,
+        "n_bootstrap": 5000
+      }
+    }
+  },
+  "paired_tests": {
+    "egcd_local_minus_prefix_tcd": {
+      "egp": {
+        "bootstrap_ci_on_diff": {
+          "n": 497,
+          "mean": 0.0667,
+          "std": 0.1833,
+          "ci_low": 0.0513,
+          "ci_high": 0.083,
+          "ci_level": 0.95,
+          "n_bootstrap": 5000
+        },
+        "paired_t": {
+          "n": 497,
+          "t": 8.114,
+          "p_approx": 4.4409e-16,
+          "mean_diff": 0.0667,
+          "note": "two-sided; normal approx to t for large n"
+        },
+        "wilcoxon": {
+          "n": 97,
+          "W_plus": 4484.0,
+          "z": 7.5833,
+          "p_approx": 3.3751e-14,
+          "note": "two-sided Wilcoxon signed-rank, normal approx"
+        }
+      },
+      "target_precision": {
+        "bootstrap_ci_on_diff": {
+          "n": 500,
+          "mean": 0.0296,
+          "std": 0.2869,
+          "ci_low": 0.0048,
+          "ci_high": 0.0547,
+          "ci_level": 0.95,
+          "n_bootstrap": 5000
+        },
+        "paired_t": {
+          "n": 500,
+          "t": 2.3111,
+          "p_approx": 0.020825,
+          "mean_diff": 0.0296,
+          "note": "two-sided; normal approx to t for large n"
+        },
+        "wilcoxon": {
+          "n": 227,
+          "W_plus": 15761.0,
+          "z": 2.8489,
+          "p_approx": 0.0043871,
+          "note": "two-sided Wilcoxon signed-rank, normal approx"
+        }
+      },
+      "n_unique_grounded": {
+        "bootstrap_ci_on_diff": {
+          "n": 500,
+          "mean": 2.81,
+          "std": 0.4028,
+          "ci_low": 2.774,
+          "ci_high": 2.844,
+          "ci_level": 0.95,
+          "n_bootstrap": 5000
+        },
+        "paired_t": {
+          "n": 500,
+          "t": 156.0031,
+          "p_approx": 0.0,
+          "mean_diff": 2.81,
+          "note": "two-sided; normal approx to t for large n"
+        },
+        "wilcoxon": {
+          "n": 500,
+          "W_plus": 125250.0,
+          "z": 19.3746,
+          "p_approx": 0.0,
+          "note": "two-sided Wilcoxon signed-rank, normal approx"
+        }
+      }
+    },
+    "egcd_local_minus_unconstrained": {
+      "egp": {
+        "bootstrap_ci_on_diff": {
+          "n": 247,
+          "mean": 0.2868,
+          "std": 0.4472,
+          "ci_low": 0.2322,
+          "ci_high": 0.3423,
+          "ci_level": 0.95,
+          "n_bootstrap": 5000
+        },
+        "paired_t": {
+          "n": 247,
+          "t": 10.0786,
+          "p_approx": 0.0,
+          "mean_diff": 0.2868,
+          "note": "two-sided; normal approx to t for large n"
+        },
+        "wilcoxon": {
+          "n": 101,
+          "W_plus": 5022.0,
+          "z": 8.2879,
+          "p_approx": 0.0,
+          "note": "two-sided Wilcoxon signed-rank, normal approx"
+        }
+      },
+      "target_precision": {
+        "bootstrap_ci_on_diff": {
+          "n": 500,
+          "mean": 0.8646,
+          "std": 0.2174,
+          "ci_low": 0.8455,
+          "ci_high": 0.8836,
+          "ci_level": 0.95,
+          "n_bootstrap": 5000
+        },
+        "paired_t": {
+          "n": 500,
+          "t": 88.9406,
+          "p_approx": 0.0,
+          "mean_diff": 0.8646,
+          "note": "two-sided; normal approx to t for large n"
+        },
+        "wilcoxon": {
+          "n": 493,
+          "W_plus": 121762.0,
+          "z": 19.2358,
+          "p_approx": 0.0,
+          "note": "two-sided Wilcoxon signed-rank, normal approx"
+        }
+      },
+      "n_unique_grounded": {
+        "bootstrap_ci_on_diff": {
+          "n": 500,
+          "mean": 3.81,
+          "std": 0.4028,
+          "ci_low": 3.774,
+          "ci_high": 3.844,
+          "ci_level": 0.95,
+          "n_bootstrap": 5000
+        },
+        "paired_t": {
+          "n": 500,
+          "t": 211.5202,
+          "p_approx": 0.0,
+          "mean_diff": 3.81,
+          "note": "two-sided; normal approx to t for large n"
+        },
+        "wilcoxon": {
+          "n": 500,
+          "W_plus": 125250.0,
+          "z": 19.3746,
+          "p_approx": 0.0,
+          "note": "two-sided Wilcoxon signed-rank, normal approx"
+        }
+      }
+    }
+  }
+}

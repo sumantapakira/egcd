@@ -1,0 +1,20 @@
+{
+  "n_pairs": 50,
+  "hf_model": "meta-llama/Meta-Llama-3-8B-Instruct",
+  "seed": 42,
+  "with_rerank": true,
+  "elapsed_sec": 4021.9,
+  "timestamp_utc": "2026-09-17T13:00:09.871044+00:00",
+  "aggregate": {
+    "egcd_egp": 0.9651,
+    "egcd_tgt": 0.9158,
+    "egcd_uniq": 3.92,
+    "egcd_abs": 0.0,
+    "egcd_str": 0.3915,
+    "egcd_rmr": 0.0733,
+    "unc_egp": 0.469,
+    "unc_str_proxy": 0.0692,
+    "mean_n_shared": 2.16,
+    "mean_union_size": 24.32
+  }
+}
